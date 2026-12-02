@@ -7,15 +7,17 @@
 <meta name="description" content="InvoicePop by NorthCedar Software: create, send and track invoices in minutes. Voice input, optional AI drafts, works without an account.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/apps/invoicepop/invoicepop.css">
 </head>
-<body>
+<body class="invoicepop-page">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="/">
       <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 L48 30 H40 L52 46 H36 V58 H28 V46 H12 L24 30 H16 Z" fill="#14532d"/></svg>
       NorthCedar Software
     </a>
-    <nav>
+    <nav aria-label="Main navigation">
       <a href="/#apps">Apps</a>
       <a href="https://invoicepop.northcedarsoftware.com/">Support</a>
       <a href="https://invoicepop.northcedarsoftware.com/privacy/">Privacy</a>
@@ -24,21 +26,23 @@
   </div>
 </header>
 
+<main id="main">
 <div class="app-hero">
-  <div class="wrap">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
     <img class="icon" src="/assets/invoicepop-icon.png" alt="InvoicePop app icon">
     <h1>InvoicePop</h1>
     <p style="font-size:26px;font-weight:800;margin:2px 0 8px">Send it. Track it. Get paid.</p>
     <p class="lede">Invoicing for freelancers and contractors — create invoices and quotes, track balances, and export PDFs from your phone or computer.</p>
     <a class="btn" href="https://app.northcedarsoftware.com/">Open InvoicePop on the web</a>
-    <p class="sub" style="margin:8px 0 18px">Web workspace: owner preview. Public access is not yet available.</p>
-    <!-- PLAY LINK: when the app is live on Google Play, remove class "disabled" and set href to the Play listing URL. -->
-    <a class="btn disabled" href="#" aria-disabled="true">Coming soon to Google Play</a>
+    <a class="btn android" href="https://play.google.com/store/apps/details?id=com.armin.contractor_invoice">Get it on Google Play</a>
+    <p class="availability">Available on Android and in your desktop browser.</p>
     <a class="btn ghost" href="https://invoicepop.northcedarsoftware.com/">Support &amp; help</a>
 
+    </div>
     <div class="phone-stage">
       <div class="phone">
-        <img class="shot" src="/assets/shots/documents.jpg" alt="InvoicePop Documents screen showing the outstanding balance, received total and open invoices">
+        <img class="shot" width="810" height="1440" fetchpriority="high" src="/assets/invoicepop/documents-current.webp" alt="InvoicePop Documents screen showing the outstanding balance, received total and open invoices">
       </div>
     </div>
   </div>
@@ -47,22 +51,22 @@
 <section>
   <div class="wrap">
     <h2>See it in action</h2>
-    <p class="sub">Real screens from InvoicePop — no mockups, no stock photos.</p>
+    <p class="sub">Current Android screens from our Google Play listing, shown with sample business records.</p>
     <div class="gallery">
       <div class="shot-card">
-        <div class="frame"><img src="/assets/shots/documents.jpg" alt="InvoicePop Documents screen"></div>
+        <div class="frame"><img width="810" height="1440" loading="lazy" src="/assets/invoicepop/documents-current.webp" alt="InvoicePop Documents screen"></div>
         <h3>Your balance at a glance</h3>
         <p>Outstanding, received and open invoices — plus New Invoice, New Quote and Quick Invoice one tap away.</p>
       </div>
       <div class="shot-card">
-        <div class="frame"><img src="/assets/shots/materials.jpg" alt="InvoicePop Materials and Services screen with trade categories"></div>
+        <div class="frame"><img width="810" height="1440" loading="lazy" src="/assets/invoicepop/materials-current.webp" alt="InvoicePop Materials and Services screen with trade categories"></div>
         <h3>Materials &amp; services, organised</h3>
         <p>Twenty trade categories — wood, cement, electrical, plumbing and more — with your own items a search away.</p>
       </div>
       <div class="shot-card">
-        <div class="frame"><img src="/assets/shots/settings.jpg" alt="InvoicePop Settings screen with currency, region and business options"></div>
-        <h3>Set up your way</h3>
-        <p>Your currency, region, paper size and units — and more than one business, each with its own customers and documents.</p>
+        <div class="frame"><img width="810" height="1440" loading="lazy" src="/assets/invoicepop/pdf-current.webp" alt="InvoicePop invoice PDF preview with print and share controls"></div>
+        <h3>Ready to print or share</h3>
+        <p>Preview a clear, professional invoice, then print it or share its PDF with your customer.</p>
       </div>
     </div>
   </div>
@@ -74,7 +78,7 @@
     <p class="sub">Built for people who would rather be on the tools than in a spreadsheet.</p>
     <div class="features">
       <div class="feature"><div class="fi">🧾</div><h3>Create in minutes</h3><p>Smart templates, saved clients and items, taxes and discounts handled — a clean invoice or quote in a few taps, exported as a polished PDF.</p></div>
-      <div class="feature"><div class="fi">🎙️</div><h3>Speak the job</h3><p>Tap “Speak job details” and say the work out loud. With your permission, InvoicePop can turn it into an editable draft — nothing is recorded or sent until you confirm.</p></div>
+      <div class="feature"><div class="fi">🎙️</div><h3>Speak the job</h3><p>Tap “Speak job details” and say the work out loud. Review your job details, then use the optional AI draft feature to turn them into an invoice you can check and edit.</p></div>
       <div class="feature"><div class="fi">👀</div><h3>See who owes you</h3><p>Open invoices, partial payments and balances at a glance — so follow-ups are a nudge, not a guessing game.</p></div>
       <div class="feature"><div class="fi">🔒</div><h3>Private by default</h3><p>Work fully on your device without an account. Optional sign-in adds cloud sync across your devices — your records stay yours.</p></div>
       <div class="feature"><div class="fi">💾</div><h3>Backups &amp; exports</h3><p>Export backups and PDFs any time, and bring your records with you when you change phones.</p></div>
@@ -98,7 +102,7 @@
     <div class="faq">
       <details>
         <summary>Can I use InvoicePop on my computer?</summary>
-        <p>The web workspace opens in your browser and lets you create invoices and quotes, manage customers, record payments and export PDFs. Web access is currently limited to the owner. Before moving existing work to a new browser or address, export a backup of any records that have not been synced.</p>
+        <p>The web workspace opens in your browser and lets you create invoices and quotes, manage customers, record payments and export PDFs. Open <a href="https://app.northcedarsoftware.com/">InvoicePop on the web</a> and sign in with the same InvoicePop account to sync your records between the web and your phone. Export a backup of any unsynced guest records before changing devices or browsers.</p>
       </details>
       <details>
         <summary>How do I get paid through InvoicePop?</summary>
@@ -131,6 +135,7 @@
   </div>
 </section>
 
+</main>
 <footer class="site">
   <div class="wrap foot">
     <div>

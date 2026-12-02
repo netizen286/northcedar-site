@@ -25,3 +25,13 @@ Adding an app later: copy `apps/invoicepop/` as the template for `apps/<newapp>/
 - [x] Real screenshots are in (`assets/shots/` — Documents, Materials & Services, Settings, taken on Android; the Settings shot is privacy-safe — it shows “Current business”, not real business names). Note: the Documents shot is an empty state (all balances CAD 0.00) — swap in richer shots with sample/live data any time by replacing the files with the same names.
 - [ ] When InvoicePop is live on Google Play: on `apps/invoicepop/index.html`, find the `PLAY LINK` comment — remove class `disabled`, set the real Play URL, and change the label to “Get it on Google Play”.
 - [ ] Everything the FAQ says is true of the app today (no payment processing, guest mode, voice/AI consent, email account deletion). Re-check the copy whenever the app’s features change.
+
+
+## InvoicePop introduction refresh — 2026-12-02
+
+- Source: this repository, main; baseline 5217ac0abda1bdaf4ee1e9e1bfc098be95dd6e87. Hosting remains GitHub Pages.
+- Scope: apps/invoicepop/index.html, its own invoicepop.css, and assets/invoicepop/. Shared style.css and other product pages are unchanged.
+- Replaced obsolete blue/purple screenshots with the current public Android Documents, Materials & Services, and PDF screens from the Invoice Pop Google Play listing (com.armin.contractor_invoice), downloaded unchanged on December 2. These contain illustrative business records, not private account screenshots.
+- Added the active Google Play link, retained the web-app link, and removed obsolete owner-only / coming-soon copy. Page colours now match InvoicePop navy and yellow.
+- Responsive checks: 320, 390, 768, 1153, 1440 px. No horizontal overflow; all header links fit. All five image instances load. Desktop/mobile appearance visually checked; computer FAQ opens with current web guidance. No application, account, DNS, backend or store configuration changed.
+- Last confirmed before publication: local page checks passed. First remaining step: push and verify the public page and assets after Pages deployment.
