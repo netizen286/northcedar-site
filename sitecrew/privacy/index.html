@@ -22,7 +22,7 @@
   <header class="site"><div class="wrap"><div class="nav"><a class="brand" href="/">NorthCedar Software</a></div></div></header>
   <main><nav aria-label="SiteCrew legal pages"><p><a href="/sitecrew/privacy/" aria-current="page">Privacy Policy</a> &middot; <a href="/sitecrew/terms/">Terms of Use</a> &middot; <a href="/sitecrew/faq/">Help and FAQ</a></p></nav><article>
 <h1 id="sitecrew-privacy-policy">SiteCrew Privacy Policy</h1>
-<p><strong>Last updated:</strong> December 1, 2026</p>
+<p><strong>Last updated:</strong> December 10, 2026</p>
 <p>SiteCrew is a time clock app for construction crews. It is made by <strong>NorthCedar Software</strong> (&quot;we&quot;, &quot;us&quot;), North Vancouver, British Columbia, Canada. This policy covers what SiteCrew collects and why, who can see it, how long we keep it, and the choices you have.</p>
 <p>Contact: <strong><a href="mailto:support@northcedarsoftware.com">support@northcedarsoftware.com</a></strong></p>
 <h2 id="who-uses-sitecrew">1. Who uses SiteCrew</h2>
@@ -78,7 +78,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>We do not collect</strong> advertising IDs, contacts, photos, files, browsing history, or card and bank details. SiteCrew has <strong>no ads</strong> and <strong>no analytics or crash-reporting tools</strong>.</p>
+<p><strong>We do not collect</strong> advertising IDs, contacts, photos, files, browsing history, or card and bank details. SiteCrew has <strong>no ads</strong> and <strong>no analytics or crash-reporting tools</strong> of its own. (Google's map component, which shows the maps, sends Google its own technical and error data; see section 5.)</p>
 <h2 id="payments-and-subscriptions">3. Payments and subscriptions</h2>
 <ul>
 <li><p>Paid plans (Crew 10, Crew 50, Unlimited) are <strong>monthly subscriptions that renew automatically</strong> until you cancel them.</p>
@@ -140,6 +140,11 @@
 <td>United States</td>
 </tr>
 <tr>
+<td>Google (Google Maps Platform)</td>
+<td>Maps and job-site address suggestions, on Android and iPhone</td>
+<td>United States and Google's other locations</td>
+</tr>
+<tr>
 <td>Google Play / Apple</td>
 <td>App download and taking payments, under their own policies</td>
 <td>Their own locations</td>
@@ -147,8 +152,10 @@
 </tbody>
 </table>
 <ul>
-<li><strong>Maps:</strong> when SiteCrew shows a map, your phone downloads the map pictures directly from <strong>OpenStreetMap</strong>'s servers. Those servers see your phone's IP address and which map area is shown, but not your name, email or hours. See <a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a></li>
-<li><strong>Address search:</strong> when an owner types a job-site address, the phone's own address service turns it into a map point. That is <strong>Google</strong> on Android and <strong>Apple</strong> on iPhone, and the typed address is sent to them.</li>
+<li><strong>Maps (Google):</strong> on both Android and iPhone, SiteCrew's maps come from <strong>Google Maps Platform</strong> (Google LLC). When the app shows a map (a job site, or where a punch was made), your phone downloads the map for that area from Google. Google receives the map area shown, your phone's IP address, and technical details about the phone and the map component (such as the phone model, system version, a map-component ID that Google says is not used to identify you, and error reports). SiteCrew does not send Google your name, email, hours or pay.</li>
+<li><strong>Job-site address search (Google):</strong> on both Android and iPhone, when an owner types a project address, the text typed is sent to <strong>Google Places</strong> to suggest addresses (street addresses only), together with your phone's IP address and SiteCrew's app identity (the app's package name and signing-certificate fingerprint on Android, its bundle ID on iPhone), which Google uses to check that the request really comes from SiteCrew. When the owner picks a suggestion, Google sends back that place's address and position. SiteCrew no longer uses OpenStreetMap or the phone's own address service (Apple's on iPhone).</li>
+<li><strong>What SiteCrew keeps from an address search:</strong> only Google's <strong>place ID</strong> for the address the owner picked, and the <strong>address text the owner saves</strong> (if the owner edits the text, the place ID is dropped). A project's map pin is always set by the owner, by tapping the map or with "Use my location"; SiteCrew does not keep Google's position for the address.</li>
+<li>Google handles what it receives under the <strong>Google Privacy Policy</strong>: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Use of the Google Maps features is also subject to the <strong>Google Maps/Google Earth Additional Terms of Service</strong>: <a href="https://maps.google.com/help/terms_maps/">https://maps.google.com/help/terms_maps/</a></li>
 <li><strong>Legal requests:</strong> we may disclose data if the law requires it, for example a valid court order.</li>
 </ul>
 <p><strong>We do not sell your personal information</strong>, and we do not share it for advertising.</p>
