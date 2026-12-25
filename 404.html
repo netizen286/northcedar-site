@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | NorthCedar Software</title>
+  <meta name="description" content="This page could not be found. Return to NorthCedar Software to explore our apps or get support.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+    .nav { flex-wrap: wrap; gap: 12px; }
+    .brand { font-size: clamp(16px, 4vw, 18px); }
+    .nav nav a { margin-left: 0; }
+    main { flex: 1; display: grid; align-content: center; text-align: center; padding: clamp(36px, 7vh, 84px) 0; }
+    .trail { display: block; width: min(100%, 470px); height: auto; margin: 0 auto; }
+    h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.12; letter-spacing: -.025em; margin: 24px 0 12px; }
+    .message { max-width: 430px; margin: 0 auto 22px; font-size: clamp(17px, 2vw, 19px); color: var(--muted); }
+    footer { color: var(--muted); font-size: 14px; text-align: center; }
+    footer .wrap { padding: 20px; border-top: 1px solid var(--line); }
+    a:focus-visible { outline: 3px solid var(--cedar); outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="/">
+          <svg aria-hidden="true" viewBox="0 0 64 64"><path fill="#14532d" d="M32 4 48 30H40L52 46H36V58H28V46H12L24 30H16Z"/></svg>
+          NorthCedar Software
+        </a>
+        <nav aria-label="Help"><a href="/#support">Support</a></nav>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <svg class="trail" viewBox="0 0 470 215" aria-hidden="true">
+        <defs>
+          <path id="cedar" d="M0 0 16 34H9L24 63H15L31 93H4V109H-4V93H-31L-15 63H-24L-9 34H-16Z"/>
+          <clipPath id="hills"><path d="M1 167Q40 98 129 92T273 56Q339 37 394 95L469 167Q455 212 235 212T1 167Z"/></clipPath>
+        </defs>
+        <circle cx="272" cy="77" r="58" fill="#f8cf79"/>
+        <g stroke="#597b62" stroke-linecap="round" stroke-width="2.5" fill="none">
+          <path d="M147 39q9-1 14 6 4-9 13-11M179 55q7-1 10 4 2-6 10-8"/>
+        </g>
+        <g clip-path="url(#hills)">
+          <path d="M0 140 96 60 148 104 194 77 256 123 322 72 363 100 399 70 470 132V215H0Z" fill="#dbe6d2"/>
+          <path d="M0 122Q112 100 233 146 338 90 470 126V215H0Z" fill="#b6cfae"/>
+          <path d="M0 147Q92 114 225 157 359 115 470 153V215H0Z" fill="#79a280"/>
+          <path d="M0 156Q93 142 246 168 354 144 470 157V215H0Z" fill="#376e4c"/>
+          <path d="M230 151C333 155 193 173 242 182S338 194 342 215H242C257 197 197 196 193 181S307 160 230 151Z" fill="#f5e5ba"/>
+        </g>
+        <g fill="#417857">
+          <use href="#cedar" transform="translate(139 70) scale(.84)"/>
+          <use href="#cedar" transform="translate(334 95) scale(.62)"/>
+          <use href="#cedar" transform="translate(410 90) scale(.82)"/>
+        </g>
+        <g fill="#14532d">
+          <use href="#cedar" transform="translate(92 37) scale(1.29)"/>
+          <use href="#cedar" transform="translate(49 95) scale(.76)"/>
+          <use href="#cedar" transform="translate(371 53) scale(1.2)"/>
+        </g>
+        <path d="M211 76v91" stroke="#845a36" stroke-width="9" stroke-linecap="round"/>
+        <path d="M172 79H247L270 102 247 125H172Z" fill="#17472e" stroke="#faf6ee" stroke-width="3" stroke-linejoin="round"/>
+        <text x="213" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" letter-spacing="2">404</text>
+      </svg>
+      <h1>Page not found</h1>
+      <p class="message">The link may be out of date. You can explore our apps or get help from the studio.</p>
+      <a class="btn" href="/">Back to home</a>
+      <a class="btn ghost" href="/#apps">Explore our apps</a>
+    </div>
+  </main>
+  <footer><div class="wrap">© 2026 NorthCedar Software</div></footer>
+</body>
+</html>
